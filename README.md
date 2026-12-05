@@ -30,4 +30,4 @@ Python, Google Colab (GPU runtime), TensorFlow/Keras, PyTorch, scikit-learn, Num
 
 ## Attribution
 
-All sources are credited in each module's README and inside the original assignment files. Images in my slide decks are my own diagrams unless the deck credits another source.
+Sources for each assignment are credited in that folder's README and inside the original assignment files.
